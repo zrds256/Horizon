@@ -5,62 +5,82 @@ date: 2026-12-16
 lang: zh
 ---
 
-> 从 37 条内容中筛选出 5 条重要资讯。
+> 从 49 条内容中筛选出 7 条重要资讯。
 
 ---
 
 **产品需求与机会**
-1. [Claude Widgets](#item-product-opportunity-1) ⭐️ ?/10
-2. [Stoic Browser](#item-product-opportunity-2) ⭐️ ?/10
-3. [Stack Overflow for Agents](#item-product-opportunity-3) ⭐️ ?/10
-4. [Sakana Code](#item-product-opportunity-4) ⭐️ ?/10
-5. [Nuv1](#item-product-opportunity-5) ⭐️ ?/10
+1. [Validere](#item-product-opportunity-1) ⭐️ ?/10
+2. [Clypy Teams](#item-product-opportunity-2) ⭐️ ?/10
+3. [Nemotron 3.5 Decision](#item-product-opportunity-3) ⭐️ ?/10
+4. [Opendive](#item-product-opportunity-4) ⭐️ ?/10
+5. [Google Lyria 4](#item-product-opportunity-5) ⭐️ ?/10
+6. [Willow Notetaker](#item-product-opportunity-6) ⭐️ ?/10
+7. [Insta360 Toast](#item-product-opportunity-7) ⭐️ ?/10
 
 ---
 
 ## 产品需求与机会
 
 <a id="item-product-opportunity-1"></a>
-### [Claude Widgets](https://www.producthunt.com/products/claude) ⭐️ ?/10
+### [Validere](https://www.producthunt.com/products/validere) ⭐️ ?/10
 
-Claude Widgets
+Validere
 
-rss · Product Hunt · 12月15日 01:25
+rss · Product Hunt · 12月15日 15:01
 
 ---
 
 <a id="item-product-opportunity-2"></a>
-### [Stoic Browser](https://www.producthunt.com/products/stoic-browser) ⭐️ ?/10
+### [Clypy Teams](https://www.producthunt.com/products/clypy) ⭐️ ?/10
 
-Stoic Browser
+Clypy Teams
 
-rss · Product Hunt · 12月15日 06:15
+rss · Product Hunt · 12月16日 06:20
 
 ---
 
 <a id="item-product-opportunity-3"></a>
-### [Stack Overflow for Agents](https://www.producthunt.com/products/stack-overflow) ⭐️ ?/10
+### [Nemotron 3.5 Decision](https://www.producthunt.com/products/nvidia) ⭐️ ?/10
 
-Stack Overflow for Agents
+Nemotron 3.5 Decision
 
-rss · Product Hunt · 12月15日 06:28
+rss · Product Hunt · 12月16日 04:39
 
 ---
 
 <a id="item-product-opportunity-4"></a>
-### [Sakana Code](https://www.producthunt.com/products/sakana-fugu) ⭐️ ?/10
+### [Opendive](https://www.producthunt.com/products/opendive-2) ⭐️ ?/10
 
-Sakana Code
+Opendive
 
-rss · Product Hunt · 12月15日 06:47
+rss · Product Hunt · 12月16日 04:42
 
 ---
 
 <a id="item-product-opportunity-5"></a>
-### [Nuv1](https://www.producthunt.com/products/nuv1) ⭐️ ?/10
+### [Google Lyria 4](https://www.producthunt.com/products/google) ⭐️ ?/10
 
-Nuv1
+Google Lyria 4
 
-rss · Product Hunt · 12月15日 07:53
+rss · Product Hunt · 12月15日 18:02
+
+---
+
+<a id="item-product-opportunity-6"></a>
+### [Willow Notetaker](https://www.producthunt.com/products/willow-voice) ⭐️ ?/10
+
+Willow Notetaker
+
+rss · Product Hunt · 12月16日 03:12
+
+---
+
+<a id="item-product-opportunity-7"></a>
+### [Insta360 Toast](https://www.producthunt.com/products/insta-360) ⭐️ ?/10
+
+Insta360 Toast
+
+rss · Product Hunt · 12月16日 05:07
 
 ---
